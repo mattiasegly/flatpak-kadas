@@ -2,8 +2,8 @@ name: gsl
 sources:
   - type: git
     url: https://git.savannah.gnu.org/git/gsl.git #browse https://git.savannah.gnu.org/cgit/gsl.git
-    tag: release-2-8
-    commit: f6de5706f9287e7b9cf5eebf31274caedf6f9603
+    tag: release-2-9
+    commit: 7bb3425396c9d8b039af3fe02759e5f9fce12224
     x-checker-data:
       type: git
       tag-pattern: release-([\d-]+)$
