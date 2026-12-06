@@ -3,7 +3,7 @@ sources:
   - type: git
     url: https://github.com/kadas-albireo/kadas-albireo2.git
     branch: main
-    commit: 2d1aa9a11c3887bc1fbce9d763fa55aa901edd65
+    commit: fee166e4fbf8787810ad7658f764c4c99bb94175
 
   - type: shell
     commands:
