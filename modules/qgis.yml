@@ -24,6 +24,14 @@ sources:
     url: https://github.com/kadas-albireo/kadas-albireo2/raw/refs/heads/main/vcpkg/ports/qgis/wcsSpatialExtentSettings.patch
     sha256: 55c6e42d53be436dfa81650d5fd1111329fafffa16fb22720e4f21dd662bd914
 
+  - type: file
+    url: https://github.com/kadas-albireo/kadas-albireo2/raw/refs/heads/main/vcpkg/ports/qgis/dem-terrain-height-at.patch
+    sha256: 7bc4b39722e0ef1866ccdbd39df9fefc96da62058cf58817a429a9806559f5be
+
+  - type: file
+    url: https://github.com/kadas-albireo/kadas-albireo2/raw/refs/heads/main/vcpkg/ports/qgis/annotation-snapping.patch
+    sha256: 5d6e7237e9f0355263e3b7d7844ddfc7ebe0aa1ac433d9500d01554c048b09a3
+
   - type: shell
     commands:
       - patch -p1 <crssync.patch
@@ -31,6 +39,8 @@ sources:
       - patch -p1 <mesh.patch
       - patch -p1 <flagDegreesUseUntranslatedStringSuffix.patch
       - patch -p1 <wcsSpatialExtentSettings.patch
+      - patch -p1 <dem-terrain-height-at.patch
+      - patch -p1 <annotation-snapping.patch
       - git grep -l '${Python_SITEARCH}' | xargs sed -i 's|\${Python_SITEARCH}|/app/lib/python3.13/site-packages|g' #crude fix for forcing cmake setting site-packages to /app instead of /usr
       - sed -i 's|sysconfig.get_path.*|"/app/lib/python3.13/site-packages"|g' cmake/FindSIP.py #force install sip files to /app instead of /usr
       - sed -i 's|qgis/\${module}|qgis/bindings/\${module}|g' python/CMakeLists.txt #force install sip files to bindings folder
