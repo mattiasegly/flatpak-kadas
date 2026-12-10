@@ -3,7 +3,7 @@ sources:
   - type: git
     url: https://github.com/tcltk/tcl.git
     tag: core-8-6-18
-    commit: 515167c897a7c8066abfbd71e8fe7bd8bf3569de
+    commit: a41461296ca77d5f558703d6efd6694232141520
     x-checker-data:
       type: git
       tag-pattern: core-([\d-]+)$
