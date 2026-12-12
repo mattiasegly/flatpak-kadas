@@ -2,8 +2,8 @@ name: gdal
 sources:
   - type: git
     url: https://github.com/OSGeo/gdal.git
-    tag: v3.13.3
-    commit: c8b4c45fca87d3e6fbf80e7a7898b8a661ad0edc
+    tag: v3.13.4
+    commit: 8dc7720ed59676579af5726ebf2be28a2626c2ea
     x-checker-data:
       type: git
 buildsystem: cmake-ninja
