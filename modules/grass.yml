@@ -2,8 +2,8 @@ name: grass
 sources:
   - type: git
     url: https://github.com/OSGeo/grass.git
-    tag: 8.5.0
-    commit: 8d6ceba290a2f0059a7301b9d4944455f313da72
+    tag: 8.6.0
+    commit: edf78e93b2ec099e627d5d35ff68960b1b3a421f
     x-checker-data:
       type: git
 buildsystem: simple
