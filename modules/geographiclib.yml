@@ -2,8 +2,8 @@ name: geographiclib
 sources:
   - type: git
     url: https://github.com/geographiclib/geographiclib.git
-    tag: v2.7
-    commit: 15cddd7eed9f7f61ead6dba2229d45b271dbdeda
+    tag: v2.8
+    commit: 0041dcbdd06bbd3e6d37844c69a3068ed7dd56f5
     x-checker-data:
       type: git
 buildsystem: cmake-ninja
