@@ -2,8 +2,8 @@ name: tcl
 sources:
   - type: git
     url: https://github.com/tcltk/tcl.git
-    tag: core-8-6-18
-    commit: a41461296ca77d5f558703d6efd6694232141520
+    tag: core-8-6-19
+    commit: 0bac793f7e9b27b48fe873d84693618f37228bd5
     x-checker-data:
       type: git
       tag-pattern: core-([\d-]+)$

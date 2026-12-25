@@ -2,8 +2,8 @@ name: opencl-clhpp
 sources:
   - type: git
     url: https://github.com/KhronosGroup/OpenCL-CLHPP.git
-    tag: v2026.05.29
-    commit: 5661a0efc215b1e05d3b90315c64f670101fdbde
+    tag: v2026.12.21
+    commit: fc7924e93c2e6e0673c1cb4e49fadd29e47c2a8b
     x-checker-data:
       type: git
     disable-fsckobjects: true #error: disallowed submodule url: https://github.com:throwtheswitch/unity.git
