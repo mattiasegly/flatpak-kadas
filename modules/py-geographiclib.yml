@@ -1,8 +1,8 @@
 name: py-geographiclib
 sources:
   - type: archive
-    url: https://files.pythonhosted.org/packages/df/78/4892343230a9d29faa1364564e525307a37e54ad776ea62c12129dbba704/geographiclib-2.1.tar.gz
-    sha256: 6a6545e6262d0ed3522e13c515713718797e37ed8c672c31ad7b249f372ef108
+    url: https://files.pythonhosted.org/packages/a2/7f/4752c1d8e8d03e8c4e98fad74633938d870490826ef109e81ba3c62cf67c/geographiclib-2.2.1.tar.gz
+    sha256: fcd3daf137cc014344aa435aedb677eac59b1ac8d509e26244d44c199a9a1b5a
     x-checker-data:
       type: pypi
       name: geographiclib
